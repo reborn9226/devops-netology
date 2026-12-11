@@ -1,2 +1,2 @@
 # devops-netology
-Работу курса devops от netology
+# *Домашние работы Ершова А.О. для курса Devops-инженер с нуля: расширенный курс от netology*
